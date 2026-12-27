@@ -1,0 +1,1 @@
+const test=require('node:test');const assert=require('node:assert/strict');const valid=s=>typeof s==='string'&&s.trim().length>0;test('rejects blank',()=>assert.equal(valid(' '),false));test('accepts name',()=>assert.equal(valid('Dev'),true));

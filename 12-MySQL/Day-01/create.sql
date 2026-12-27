@@ -1,0 +1,4 @@
+CREATE DATABASE IF NOT EXISTS practice;
+USE practice;
+CREATE TABLE IF NOT EXISTS day1_students(id INT PRIMARY KEY,name VARCHAR(50),score INT);
+INSERT IGNORE INTO day1_students VALUES(1,'Dev',80);

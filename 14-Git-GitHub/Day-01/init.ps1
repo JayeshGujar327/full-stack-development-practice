@@ -1,0 +1,1 @@
+$dir=Join-Path ([System.IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString()); New-Item -ItemType Directory $dir | Out-Null; git -C $dir init; 'Practice' | Set-Content (Join-Path $dir README.md); git -C $dir add README.md; git -C $dir -c user.name=Practice -c user.email=practice@example.invalid commit -m 'Initial commit'; Write-Output $dir
