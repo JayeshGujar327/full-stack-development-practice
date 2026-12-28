@@ -56,3 +56,37 @@ Day 1: 32 exercises across 16 tracks. Runtime verification pending.
 - Spring/Spring Boot, MySQL, PowerShell/Git exercises and Docker/Compose: execution not verified (required tools/services unavailable).
 
 Next: Day 3 fundamentals, building on Day 2.
+
+## Day 2 bonus — 28 December 2026
+
+32 additional, distinct practice exercises (two per track). These are supplemental Day 2 exercises rather than a replacement for the regular Day 3 schedule. The curriculum now contains 96 exercises, including this bonus set. The content is AI-generated practice material; it does not establish that the learner solved these independently.
+
+| Track | Bonus exercises |
+|---|---|
+| [01-HTML](01-HTML/Day-02-Bonus/README.md) | Native disclosure panels; Native progress and meter |
+| [02-CSS](02-CSS/Day-02-Bonus/README.md) | Fluid typography; Sticky section navigation |
+| [03-Tailwind-CSS](03-Tailwind-CSS/Day-02-Bonus/README.md) | Responsive content visibility; Focus and invalid states |
+| [04-Bootstrap](04-Bootstrap/Day-02-Bonus/README.md) | Bootstrap confirmation modal; Bootstrap content tabs |
+| [05-JavaScript](05-JavaScript/Day-02-Bonus/README.md) | Deduplicate values; Group objects by category |
+| [06-TypeScript](06-TypeScript/Day-02-Bonus/README.md) | Interface and optional field; Type narrowing |
+| [07-React](07-React/Day-02-Bonus/README.md) | Reusable components with props; Search filtered list |
+| [08-Java](08-Java/Day-02-Bonus/README.md) | Method overloading; Inheritance and overriding |
+| [09-Spring](09-Spring/Day-02-Bonus/README.md) | Resolve multiple beans with Qualifier; Profile-specific beans |
+| [10-Spring-Boot](10-Spring-Boot/Day-02-Bonus/README.md) | Externalized configuration; RestControllerAdvice exception mapping |
+| [11-MongoDB](11-MongoDB/Day-02-Bonus/README.md) | MongoDB field projection; MongoDB aggregate totals |
+| [12-MySQL](12-MySQL/Day-02-Bonus/README.md) | SQL INNER JOIN; SQL GROUP BY and HAVING |
+| [13-REST-API](13-REST-API/Day-02-Bonus/README.md) | REST query string search; REST method handling |
+| [14-Git-GitHub](14-Git-GitHub/Day-02-Bonus/README.md) | Git stash and restore; Git revert safely |
+| [15-Testing](15-Testing/Day-02-Bonus/README.md) | Test exception behavior; Test asynchronous outcomes |
+| [16-Deployment](16-Deployment/Day-02-Bonus/README.md) | Read-only static site bind mount; Multi-stage Docker build |
+
+### Bonus verification
+
+- Java: two programs executed using Java 21 source-file mode; expected output confirmed.
+- JavaScript and TypeScript: four examples executed under Node 24; TypeScript static type checking was not available.
+- Git: both isolated local practice scripts ran successfully; they never pushed to a remote.
+- Unit testing: four Node test cases passed. REST: four local HTTP requests checked successfully, including error statuses and Allow header.
+- Deployment: Node build stage script ran locally and produced the expected HTML artifact; Docker execution was not verified.
+- HTML static parsing, inline script syntax, MongoDB JavaScript syntax and POM XML parsing passed. Browser interaction, CDN loading, Spring, Spring Boot, MongoDB database operations, MySQL and Docker/Compose integration were not executed here.
+
+Regular Day 3 remains next.

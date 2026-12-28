@@ -1,0 +1,1 @@
+const fs=require('node:fs');fs.mkdirSync('dist',{recursive:true});fs.writeFileSync('dist/index.html','<!doctype html><html lang="en"><meta charset="utf-8"><title>Build exercise</title><h1>Generated learning page</h1></html>');
