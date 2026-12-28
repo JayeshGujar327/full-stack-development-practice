@@ -1,0 +1,10 @@
+services:
+  static:
+    image: nginx:alpine
+    ports:
+      - "127.0.0.1:8093:80"
+    volumes:
+      - type: bind
+        source: ./site
+        target: /usr/share/nginx/html
+        read_only: true
