@@ -1,0 +1,15 @@
+# Challenge: Reach a web server from a peer container without publishing host ports.
+# Run docker compose -f network.yaml up --abort-on-container-exit --exit-code-from probe then docker compose -f network.yaml down. Service DNS resolves web.
+services:
+  web:
+    image: nginx:alpine
+    networks: [practice]
+  probe:
+    image: curlimages/curl:8.12.1
+    depends_on: [web]
+    networks: [practice]
+    # Retry during nginx startup. Expect an HTTP 200 response and the welcome page.
+    command: ["--retry", "8", "--retry-connrefused", "--retry-delay", "1", "--fail", "--include", "http://web:80/"]
+networks:
+  practice:
+    internal: true
