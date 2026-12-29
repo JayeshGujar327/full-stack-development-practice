@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Align actions on unequal cards</title>
+</head><body>
+<!-- Challenge: Keep card links aligned despite unequal descriptions.
+Run: Open in a browser. Resize. Flex stretches siblings and auto margin consumes spare height. -->
+<style>
+section {display:flex; flex-wrap:wrap; gap:1rem}
+article {display:flex; flex-direction:column; flex:1 1 12rem; padding:1rem; background:#edf2fb}
+a {margin-top:auto}
+</style>
+<section>
+ <article><h2>HTML</h2><p>Build forms.</p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">Read HTML</a></article>
+ <article><h2>CSS</h2><p>Align cards.</p><p>Compare narrow and wide screens.</p><a href="https://developer.mozilla.org/en-US/docs/Web/CSS">Read CSS</a></article>
+</section>
+</body></html>
