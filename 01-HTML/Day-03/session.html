@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validate a study session</title>
+</head><body>
+<!-- Challenge: Reject blank topics and durations outside 15–90 minutes in 15 minute steps.
+Run: Open in a browser. Try 20 then 45. Native constraints gate the submit event. -->
+<form>
+  <label>Topic <input required pattern=".*\S.*" name="topic"></label>
+  <label>Minutes <input type="number" name="minutes" min="15" max="90" step="15" required></label>
+  <button>Plan</button>
+  <output aria-live="polite"></output>
+</form>
+<script>
+document.querySelector('form').onsubmit = event => {
+  event.preventDefault();
+  const data = new FormData(event.target);
+  document.querySelector('output').textContent =
+    data.get('topic').trim() + ' for ' + data.get('minutes') + ' minutes';
+};
+</script>
+</body></html>
