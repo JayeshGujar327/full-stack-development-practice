@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Span featured lessons across a grid</title>
+</head><body>
+<!-- Challenge: Make one lesson span two columns only on desktop.
+Run: Open in a browser. Internet required. md activates both the grid columns and span. -->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<main class="grid gap-4 p-6 md:grid-cols-3">
+ <h1 class="rounded bg-indigo-900 p-6 text-white md:col-span-2">Featured: API design</h1>
+ <p class="rounded bg-indigo-100 p-6">Practice: routing</p>
+ <p class="rounded bg-indigo-100 p-6">Review: methods</p>
+</main>
+</body></html>
