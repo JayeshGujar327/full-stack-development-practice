@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rearrange a dashboard using named areas</title>
+</head><body>
+<!-- Challenge: Move a sidebar below the main panel on small screens.
+Run: Open in a browser. At 640px named areas change shape without reordering markup. -->
+<style>
+body {display:grid; gap:1rem; grid-template-areas:"heading" "work" "notes"}
+body > * {background:#eef6f5; padding:1rem}
+header {grid-area:heading} main {grid-area:work} aside {grid-area:notes}
+@media(min-width:640px) {
+ body {grid-template-columns:2fr 1fr;grid-template-areas:"heading heading" "work notes"}
+}
+</style>
+<header>Study plan</header><main>Today: REST methods</main><aside>Next: tests</aside>
+</body></html>
