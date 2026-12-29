@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean up a study timer effect</title>
+</head><body>
+<!-- Challenge: Start and pause a timer without leaving intervals running.
+Run: Open in a browser. Internet required. Cleanup runs before the effect restarts or the component unmounts. -->
+<div id="app"></div>
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script>
+const h = React.createElement;
+function App() {
+  const [seconds, setSeconds] = React.useState(0);
+  const [running, setRunning] = React.useState(false);
+  React.useEffect(() => {
+    if (!running) return;
+    const id = setInterval(() => setSeconds(value => value + 1), 1000);
+    return () => clearInterval(id);
+  }, [running]);
+  return h('main', null, h('h1', null, seconds + ' seconds'),
+    h('button', {onClick:()=>setRunning(value => !value)}, running ? 'Pause' : 'Start'),
+    h('button', {onClick:()=>{setRunning(false); setSeconds(0);}}, 'Reset'));
+}
+ReactDOM.createRoot(document.getElementById('app')).render(h(App));
+</script>
+</body></html>
