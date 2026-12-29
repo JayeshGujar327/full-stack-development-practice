@@ -55,7 +55,7 @@ Day 1: 32 exercises across 16 tracks. Runtime verification pending.
 - MongoDB scripts: JavaScript syntax checked, not run against MongoDB.
 - Spring/Spring Boot, MySQL, PowerShell/Git exercises and Docker/Compose: execution not verified (required tools/services unavailable).
 
-Next: Day 3 fundamentals, building on Day 2.
+Day 2 review: revisit any examples that were only checked for syntax.
 
 ## Day 2 bonus — 28 December 2026
 
@@ -89,4 +89,38 @@ Next: Day 3 fundamentals, building on Day 2.
 - Deployment: Node build stage script ran locally and produced the expected HTML artifact; Docker execution was not verified.
 - HTML static parsing, inline script syntax, MongoDB JavaScript syntax and POM XML parsing passed. Browser interaction, CDN loading, Spring, Spring Boot, MongoDB database operations, MySQL and Docker/Compose integration were not executed here.
 
-Regular Day 3 remains next.
+## Day 3 — 29 December 2026
+
+32 new exercises across 16 tracks. The first three days contain 96 core exercises plus 32 Day 2 bonus exercises (128 prepared in total). These are AI-generated practice solutions. Track your independent attempts separately.
+
+Read each challenge first, try it in a separate file, then compare your result with the linked example. Run commands from the file's directory.
+
+| Track | Exercise 1 | Exercise 2 |
+|---|---|---|
+| 01-HTML | [Validate a study session](01-HTML/Day-03/session.html) | [Switch diagram orientation with picture](01-HTML/Day-03/diagram.html) |
+| 02-CSS | [Align actions on unequal cards](02-CSS/Day-03/actions.html) | [Rearrange a dashboard using named areas](02-CSS/Day-03/areas.html) |
+| 03-Tailwind-CSS | [Span featured lessons across a grid](03-Tailwind-CSS/Day-03/lessons.html) | [Toggle an accessible night theme](03-Tailwind-CSS/Day-03/theme.html) |
+| 04-Bootstrap | [Collapse a lesson navbar](04-Bootstrap/Day-03/navbar.html) | [Build equal-height responsive course cards](04-Bootstrap/Day-03/courses.html) |
+| 05-JavaScript | [Rank unfinished lessons](05-JavaScript/Day-03/rank.cjs) | [Extract nested API metadata](05-JavaScript/Day-03/metadata.cjs) |
+| 06-TypeScript | [Guard seat reservations with a class](06-TypeScript/Day-03/Seats.ts) | [Restrict profile updates with utility types](06-TypeScript/Day-03/profile.ts) |
+| 07-React | [Track completed lessons immutably](07-React/Day-03/checklist.html) | [Clean up a study timer effect](07-React/Day-03/timer.html) |
+| 08-Java | [Share scoring rules with an abstract class](08-Java/Day-03/Scoring.java) | [Swap formatting strategies with an interface](08-Java/Day-03/Report.java) |
+| 09-Spring | [Observe Spring bean startup and shutdown](09-Spring/Day-03/Lifecycle.java) | [Inject an ordered list of transformations](09-Spring/Day-03/Pipeline.java) |
+| 10-Spring-Boot | [Validate a JSON study plan](10-Spring-Boot/Day-03/PlanApi.java) | [Map internal records to response DTOs](10-Spring-Boot/Day-03/LessonApi.java) |
+| 11-MongoDB | [Inspect a compound index](11-MongoDB/Day-03/index.js) | [Paginate tied scores with a cursor](11-MongoDB/Day-03/pages.js) |
+| 12-MySQL | [Compare attempts to subject averages](12-MySQL/Day-03/averages.sql) | [Enforce enrollment constraints](12-MySQL/Day-03/enroll.sql) |
+| 13-REST-API | [Replace a task idempotently with PUT](13-REST-API/Day-03/put.cjs) | [Delete once and check resource absence](13-REST-API/Day-03/delete.cjs) |
+| 14-Git-GitHub | [Cherry-pick only a documentation fix](14-Git-GitHub/Day-03/pick.sh) | [Rebase a private topic onto updated main](14-Git-GitHub/Day-03/rebase.sh) |
+| 15-Testing | [Mock a notification dependency](15-Testing/Day-03/notify.test.cjs) | [Prevent zero-score fallback regressions](15-Testing/Day-03/score.test.cjs) |
+| 16-Deployment | [Fail fast on invalid environment settings](16-Deployment/Day-03/config.cjs) | [Resolve a service over an internal Docker network](16-Deployment/Day-03/network.yaml) |
+
+### Running and checking Day 3
+
+- Web: open each HTML file in a browser. Tailwind, Bootstrap and React use public CDNs for practice. HTML parsing and inline script syntax passed. Browser interaction and CDN loading remain unverified.
+- JavaScript, TypeScript, REST and tests: use Node 24. Both JavaScript and both TypeScript examples ran successfully. TypeScript ran with type stripping only. The HTTP examples start local servers on temporary ports and perform their own checks. PUT and DELETE passed, as did all five Node test cases.
+- Java: both examples passed in Java 21 source-file mode. Spring and Spring Boot examples require JBang, Java 17+ and dependency access. Their Java syntax was checked, but the frameworks were not run.
+- Databases: use a local practice database. MongoDB scripts passed JavaScript syntax checks. Both SQL solutions passed SQLite compatibility checks, including invalid enrollment attempts. Native MongoDB and MySQL execution remains unverified.
+- Git: both scripts passed in isolated temporary repositories using Bash and Git.
+- Deployment: the port configuration checks passed. Compose YAML parsed successfully. Docker networking was not run.
+
+Next up for Day 4: build on these fundamentals with accessible forms, state transitions, collection processing and data validation.
