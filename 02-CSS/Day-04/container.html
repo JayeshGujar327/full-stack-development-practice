@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adapt cards to parent width</title>
+
+</head><body>
+<main style="padding:1rem">
+<h1>Adapt cards to parent width</h1>
+<p>Drag the lower corner on desktop. The query measures the section instead of the viewport, so wide cards show time beside the title.</p>
+<style>
+section {container-type:inline-size; resize:horizontal; overflow:auto; width:75%; max-width:100%; border:1px solid}
+article {display:grid; gap:1rem; padding:1rem}
+@container (min-width:22rem) {article {grid-template-columns:1fr auto}}
+</style>
+<section><article><strong>Review Java maps</strong><span>25 minutes</span></article></section>
+</main></body></html>
