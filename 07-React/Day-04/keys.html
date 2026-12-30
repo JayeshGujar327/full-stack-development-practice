@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset local notes when topics change</title>
+<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+</head><body>
+<main style="padding:1rem">
+<h1>Reset local notes when topics change</h1>
+<p>Type a note and switch topics. Changing the component key creates a fresh editor. Remove the key to observe state reuse.</p>
+<div id="app"></div>
+<script>
+const h = React.createElement;
+function Editor({topic}) {
+  const [note, setNote] = React.useState('');
+  return h('label', null, topic+' notes ',
+    h('textarea', {value:note, onChange:e=>setNote(e.target.value)}));
+}
+function App() {
+  const [topic, setTopic] = React.useState('Java');
+  return h('section', null,
+    h('button',{onClick:()=>setTopic(topic==='Java'?'SQL':'Java')},'Switch topic and discard draft'),
+    h(Editor,{topic,key:topic}));
+}
+ReactDOM.createRoot(document.getElementById('app')).render(h(App));
+</script>
+</main></body></html>
