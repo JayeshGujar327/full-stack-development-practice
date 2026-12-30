@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Style a checked solution</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head><body>
+<main style="padding:1rem">
+<h1>Style a checked solution</h1>
+<p>Tab and press Space. The visually hidden checkbox stays keyboard accessible and peer styles its following sibling.</p>
+<label class="block max-w-xs cursor-pointer">
+  <input type="checkbox" class="peer sr-only">
+  <span class="block rounded border p-3 peer-focus-visible:ring-2 peer-checked:bg-green-100 peer-checked:line-through">Trace a REST request</span>
+</label>
+</main></body></html>
