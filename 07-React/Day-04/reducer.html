@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enforce quiz transitions with a reducer</title>
+<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+</head><body>
+<main style="padding:1rem">
+<h1>Enforce quiz transitions with a reducer</h1>
+<p>Try Finish before Start. A pure reducer ignores illegal transitions and handles reset from any state.</p>
+<div id="app"></div>
+<script>
+const h = React.createElement;
+function step(state, action) {
+  if (action === 'reset') return 'ready';
+  if (state === 'ready' && action === 'start') return 'active';
+  if (state === 'active' && action === 'finish') return 'done';
+  return state;
+}
+function App() {
+  const [state, dispatch] = React.useReducer(step, 'ready');
+  return h('section', null, h('p', {role:'status'}, state),
+    ...['start','finish','reset'].map(a =>
+      h('button', {key:a, onClick:()=>dispatch(a)}, a)));
+}
+ReactDOM.createRoot(document.getElementById('app')).render(h(App));
+</script>
+</main></body></html>
