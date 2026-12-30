@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Return focus from a native dialog</title>
+
+</head><body>
+<main style="padding:1rem">
+<h1>Return focus from a native dialog</h1>
+<p>Open with Enter and close with Escape. The modal makes background controls inert and restores focus to the opener.</p>
+<button id="show">Review shortcut keys</button>
+<dialog aria-labelledby="heading" id="help">
+  <h2 id="heading">Shortcuts</h2>
+  <p>Press Escape to dismiss this panel.</p>
+  <form method="dialog"><button autofocus>Close</button></form>
+</dialog>
+<script>
+document.querySelector('#show').onclick = () => document.querySelector('#help').showModal();
+</script>
+</main></body></html>
