@@ -123,4 +123,39 @@ Read each challenge first, try it in a separate file, then compare your result w
 - Git: both scripts passed in isolated temporary repositories using Bash and Git.
 - Deployment: the port configuration checks passed. Compose YAML parsed successfully. Docker networking was not run.
 
-Next up for Day 4: build on these fundamentals with accessible forms, state transitions, collection processing and data validation.
+## Day 4 — 30 December 2026
+
+32 AI-generated practice exercises across 16 tracks. The first four days now cover 128 core exercises plus 32 bonus exercises. These are prepared examples. Record your own independent solutions separately.
+
+Try predicting each result first, then run the example and change one input to test your understanding.
+
+| Track | Exercise A | Exercise B |
+|---|---|---|
+| 01-HTML | [Group related radio choices](01-HTML/Day-04/choices.html) | [Return focus from a native dialog](01-HTML/Day-04/dialog.html) |
+| 02-CSS | [Contain long identifiers](02-CSS/Day-04/wrap.html) | [Adapt cards to parent width](02-CSS/Day-04/container.html) |
+| 03-Tailwind-CSS | [Style a checked solution](03-Tailwind-CSS/Day-04/peer.html) | [Prepare a printable review sheet](03-Tailwind-CSS/Day-04/print.html) |
+| 04-Bootstrap | [Reserve responsive preview space](04-Bootstrap/Day-04/ratio.html) | [Show linked Bootstrap feedback](04-Bootstrap/Day-04/validation.html) |
+| 05-JavaScript | [Count consecutive practice days](05-JavaScript/Day-04/streak.cjs) | [Merge newer task snapshots](05-JavaScript/Day-04/merge.cjs) |
+| 06-TypeScript | [Handle every upload outcome](06-TypeScript/Day-04/events.ts) | [Select a type-safe table column](06-TypeScript/Day-04/columns.ts) |
+| 07-React | [Enforce quiz transitions with a reducer](07-React/Day-04/reducer.html) | [Reset local notes when topics change](07-React/Day-04/keys.html) |
+| 08-Java | [Rotate unfinished lessons fairly](08-Java/Day-04/QueueLab.java) | [Keep the best score per topic](08-Java/Day-04/Best.java) |
+| 09-Spring | [Publish a typed study event](09-Spring/Day-04/Events.java) | [Use a fallback for a missing bean](09-Spring/Day-04/OptionalBean.java) |
+| 10-Spring-Boot | [Read an optional client header](10-Spring-Boot/Day-04/HeaderApi.java) | [Create a resource with a Location header](10-Spring-Boot/Day-04/ResourceApi.java) |
+| 11-MongoDB | [Match conditions on the same attempt](11-MongoDB/Day-04/match.js) | [Normalize imported marks safely](11-MongoDB/Day-04/convert.js) |
+| 12-MySQL | [Find students missing a submission](12-MySQL/Day-04/gaps.sql) | [Rank ties within each subject](12-MySQL/Day-04/ranking.sql) |
+| 13-REST-API | [Revalidate a cached lesson](13-REST-API/Day-04/cache.cjs) | [Preserve a POST through a redirect](13-REST-API/Day-04/redirect.cjs) |
+| 14-Git-GitHub | [Diagnose an ignored local file](14-Git-GitHub/Day-04/ignore.sh) | [Read a tagged release without switching branches](14-Git-GitHub/Day-04/tag.sh) |
+| 15-Testing | [Test expiry with an injected clock](15-Testing/Day-04/clock.test.cjs) | [Detect accidental input mutation](15-Testing/Day-04/mutation.test.cjs) |
+| 16-Deployment | [Verify an artifact before release](16-Deployment/Day-04/integrity.cjs) | [Distinguish liveness and readiness](16-Deployment/Day-04/readiness.cjs) |
+
+### Running and checking Day 4
+
+From the directory of each exercise, substitute the linked filename below.
+
+- Open HTML files in a modern browser. Tailwind, Bootstrap and React need internet access for CDN assets. Inline JavaScript passed syntax checks. Browser behavior remains untested.
+- Use `node FILE` on Node 24 for JavaScript, TypeScript, REST, testing and deployment. All ten examples ran successfully, including four test cases. TypeScript used native stripping without static type checking. The HTTP demos use temporary loopback ports.
+- Use `java FILE.java` for Java and `bash FILE.sh` for Git. Both pairs passed. Each Git lab prints its disposable repository path.
+- Run Spring and Spring Boot individually with `jbang FILE.java` and Java 17+. Stop each Boot server before starting another. JBang was unavailable, so all four framework examples remain untested.
+- Use `mongosh --file FILE.js` with MongoDB 6+ or `mysql DATABASE < FILE.sql` with MySQL 8. MongoDB syntax passed Node checks. SQLite returned B and ranks 1,1,2,1 for the SQL examples. Neither database was tested natively.
+
+Day 5 will connect form inputs to API errors and persistence checks.
