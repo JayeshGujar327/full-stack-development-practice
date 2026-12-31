@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Separate draft and publish validation</title>
+<body style="padding:2rem">
+<h1>Separate draft and publish validation</h1>
+<p>Try both buttons with an empty title. Only the clicked submit button adds its intent to the URL.</p>
+<form>
+  <label>Title <input required name="title"></label>
+  <button name="intent" value="draft" formnovalidate>Save draft</button>
+  <button name="intent" value="publish">Publish</button>
+</form>
+</body></html>
