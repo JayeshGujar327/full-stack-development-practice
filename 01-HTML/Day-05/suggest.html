@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suggest subjects without restricting entry</title>
+<body style="padding:2rem">
+<h1>Suggest subjects without restricting entry</h1>
+<p>Try typing Java, then Rust. A datalist suggests values but permits new subjects.</p>
+<form>
+  <label>Subject <input name="subject" list="topics" required></label>
+  <datalist id="topics"><option value="Java"><option value="JavaScript"></datalist>
+  <button>Check query string</button>
+</form>
+</body></html>
