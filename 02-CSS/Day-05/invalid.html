@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delay warnings until interaction</title>
+<body style="padding:2rem">
+<h1>Delay warnings until interaction</h1>
+<p>Submit an empty field, then correct it. The user-invalid selector avoids premature errors.</p>
+<style>
+input:user-invalid { border: 2px solid maroon }
+input:not(:user-invalid) + span { display:none }
+</style>
+<form><label>Score <input type="number" required min="0" max="100"><span>Enter 0 to 100</span></label>
+<button>Check</button></form>
+</body></html>
