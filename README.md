@@ -159,3 +159,39 @@ From the directory of each exercise, substitute the linked filename below.
 - Use `mongosh --file FILE.js` with MongoDB 6+ or `mysql DATABASE < FILE.sql` with MySQL 8. MongoDB syntax passed Node checks. SQLite returned B and ranks 1,1,2,1 for the SQL examples. Neither database was tested natively.
 
 Day 5 will connect form inputs to API errors and persistence checks.
+
+## Day 5 — 31 December 2026
+
+32 AI-generated practice exercises, two per track. Total prepared: 160 core + 32 bonus = 192. Count your own solutions separately.
+
+Follow a draft from input to storage. Predict what happens with an empty title, a repeated submission and an outdated version. Try each problem before reading its solution.
+
+| Track | Exercise A | Exercise B |
+|---|---|---|
+| 01-HTML | [Suggest subjects without restricting entry](01-HTML/Day-05/suggest.html) | [Separate draft and publish validation](01-HTML/Day-05/intent.html) |
+| 02-CSS | [Delay warnings until interaction](02-CSS/Day-05/invalid.html) | [Highlight the active group](02-CSS/Day-05/focus.html) |
+| 03-Tailwind-CSS | [Respect reduced motion during sync](03-Tailwind-CSS/Day-05/motion.html) | [Reveal draft actions on keyboard focus](03-Tailwind-CSS/Day-05/draft.html) |
+| 04-Bootstrap | [Attach units to a duration field](04-Bootstrap/Day-05/units.html) | [Build a single-choice filter toolbar](04-Bootstrap/Day-05/filter.html) |
+| 05-JavaScript | [Reject partial numeric scores](05-JavaScript/Day-05/marks.cjs) | [Preserve repeated form fields](05-JavaScript/Day-05/topics.cjs) |
+| 06-TypeScript | [Validate an unknown response](06-TypeScript/Day-05/guard.ts) | [Collect validation errors by field](06-TypeScript/Day-05/messages.ts) |
+| 07-React | [Focus the first rejected field](07-React/Day-05/ref.html) | [Synchronize sibling score displays](07-React/Day-05/lift.html) |
+| 08-Java | [Reject impossible dates](08-Java/Day-05/Deadline.java) | [Round-trip a saved attempt](08-Java/Day-05/Attempts.java) |
+| 09-Spring | [Restrict writable form fields](09-Spring/Day-05/Binding.java) | [Convert form text to a duration](09-Spring/Day-05/DurationLab.java) |
+| 10-Spring-Boot | [Detect duplicate draft submissions](10-Spring-Boot/Day-05/DraftApi.java) | [Report a blank form title](10-Spring-Boot/Day-05/FormApi.java) |
+| 11-MongoDB | [Avoid duplicate topic tags](11-MongoDB/Day-05/topics.js) | [Prevent stale draft overwrites](11-MongoDB/Day-05/stale.js) |
+| 12-MySQL | [Roll back a single edit](12-MySQL/Day-05/undo.sql) | [Find missing titles after trimming](12-MySQL/Day-05/clean.sql) |
+| 13-REST-API | [Negotiate a lesson response](13-REST-API/Day-05/accept.cjs) | [Inspect metadata without downloading content](13-REST-API/Day-05/head.cjs) |
+| 14-Git-GitHub | [Unstage a note without losing edits](14-Git-GitHub/Day-05/unstage.sh) | [Trace the commit that introduced a word](14-Git-GitHub/Day-05/history.sh) |
+| 15-Testing | [Check both ends of a score interval](15-Testing/Day-05/bounds.test.cjs) | [Test a query string round trip](15-Testing/Day-05/roundtrip.test.cjs) |
+| 16-Deployment | [Switch a release pointer atomically](16-Deployment/Day-05/release.cjs) | [Bound deployment retries](16-Deployment/Day-05/retry.cjs) |
+
+### Run from each exercise directory
+
+- Open HTML files in a browser. Tailwind, React and Bootstrap use CDNs. Basic markup presence and inline script syntax checked only. Browser behavior and CDN access remain untested.
+- Node 24: `node FILE` for JavaScript, TypeScript, REST, tests and deployment. All ten scripts passed including seven tests. No static TypeScript check. REST starts temporary loopback servers.
+- Java 21: `java FILE.java`. Both standalone programs passed. For Spring and Boot use JBang on Java 17+ with dependency access: `jbang FILE.java`. Stop each Boot app before running the next. These four examples were not run.
+- MongoDB: `mongosh --file FILE.js` on a local practice instance with permission to create and drop temporary collections in studyPractice. Syntax checked only.
+- MySQL 8: `mysql DATABASE < FILE.sql` in a practice database. SQLite compatibility checks returned 75 and IDs 1, 2. Native MySQL remains untested.
+- Git: `bash FILE.sh`. Both passed in disposable repositories. Deployment labs run locally without publishing anything.
+
+Next: Day 6 starts the core phase. Extend form validation into reusable service rules.
