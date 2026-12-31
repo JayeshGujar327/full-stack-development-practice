@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reveal draft actions on keyboard focus</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<body style="padding:2rem">
+<h1>Reveal draft actions on keyboard focus</h1>
+<p>Tab into the card or hover over it. The button starts visible on small screens.</p>
+<article class="group border p-4 rounded">
+<label>Draft <input class="border" value="SQL"></label>
+<button class="sm:opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 bg-blue-800 text-white px-3"
+ onclick="this.closest('article').querySelector('input').value=''">Clear</button>
+</article>
+</body></html>
