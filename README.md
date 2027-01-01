@@ -195,3 +195,44 @@ Follow a draft from input to storage. Predict what happens with an empty title, 
 - Git: `bash FILE.sh`. Both passed in disposable repositories. Deployment labs run locally without publishing anything.
 
 Next: Day 6 starts the core phase. Extend form validation into reusable service rules.
+
+## Day 6 — 1 January 2027
+
+Core phase · 32 AI-generated practice exercises · 192 core + 32 bonus = 224 prepared.
+Track your own completed solutions separately.
+
+Follow a rule from the UI to the API and database. Try changing a boundary before running each solution.
+For example, can one lesson start exactly when another ends? Compare JavaScript and SQL.
+
+| Track | Exercise A | Exercise B |
+|---|---|---|
+| 01-HTML | [Associate seat counts with table headers](01-HTML/Day-06/capacity.html) | [Read topic limits from data attributes](01-HTML/Day-06/quota.html) |
+| 02-CSS | [Highlight the field linked from an error](02-CSS/Day-06/summary.html) | [Label mandatory rows using a child selector](02-CSS/Day-06/required.html) |
+| 03-Tailwind-CSS | [Explain invalid values with peer utilities](03-Tailwind-CSS/Day-06/limit.html) | [Mute archived lessons with data variants](03-Tailwind-CSS/Day-06/archive.html) |
+| 04-Bootstrap | [Expose a segmented review progress bar](04-Bootstrap/Day-06/progress.html) | [Exclude locked options from form data](04-Bootstrap/Day-06/locked.html) |
+| 05-JavaScript | [Compose independent title rules](05-JavaScript/Day-06/compose.mjs) | [Detect overlapping study slots](05-JavaScript/Day-06/conflicts.mjs) |
+| 06-TypeScript | [Brand validated minute counts](06-TypeScript/Day-06/minutes.ts) | [Check a complete role permission matrix](06-TypeScript/Day-06/permissions.ts) |
+| 07-React | [Show field errors only after blur](07-React/Day-06/blur.html) | [Share a review policy through context](07-React/Day-06/policy.html) |
+| 08-Java | [Protect a record with constructor checks](08-Java/Day-06/StudySlot.java) | [Guard review transitions with an enum](08-Java/Day-06/Review.java) |
+| 09-Spring | [Attach a cross-field error to the end time](09-Spring/Day-06/SlotValidator.java) | [Translate a rejection code by locale](09-Spring/Day-06/RuleMessages.java) |
+| 10-Spring-Boot | [Map a domain exception to HTTP 422](10-Spring-Boot/Day-06/SlotApi.java) | [Reject unsupported request media types](10-Spring-Boot/Day-06/TopicApi.java) |
+| 11-MongoDB | [Reserve only when a seat remains](11-MongoDB/Day-06/capacity.js) | [Split valid and rejected marks in one pipeline](11-MongoDB/Day-06/audit.js) |
+| 12-MySQL | [Find conflicting room bookings with a self join](12-MySQL/Day-06/collisions.sql) | [Identify the first daily quota breach](12-MySQL/Day-06/quota.sql) |
+| 13-REST-API | [Reject a stale edit with If-Match](13-REST-API/Day-06/precondition.mjs) | [Discover allowed methods with OPTIONS](13-REST-API/Day-06/methods.mjs) |
+| 14-Git-GitHub | [Shelve only the unfinished lesson](14-Git-GitHub/Day-06/stash.sh) | [Undo a published mistake with a new commit](14-Git-GitHub/Day-06/revert.sh) |
+| 15-Testing | [Test normalization idempotence](15-Testing/Day-06/normalize.test.mjs) | [Verify asynchronous rejection before saving](15-Testing/Day-06/reject.test.mjs) |
+| 16-Deployment | [Gate a rollout on sample size and error rate](16-Deployment/Day-06/canary.mjs) | [Reject incomplete static release bundles](16-Deployment/Day-06/manifest.mjs) |
+
+### Day 6 run guide and verification
+
+From each Day-06 directory, substitute the linked filename for FILE.
+
+- HTML, CSS, Tailwind, Bootstrap and React: open each HTML file in a browser. Allow CDN access for the frameworks. Markup presence and inline script syntax checked. Both React examples also rendered with local React on the server. Browser interactions and CDN styling remain untested.
+- JavaScript, TypeScript, REST, testing and deployment: `node FILE` on Node 24. All ten scripts passed, including five tests. TypeScript also passed strict static checking. The REST scripts bind temporary loopback servers. Deployment is simulated locally.
+- Java 21: `java FILE.java`. Both programs passed.
+- Spring and Spring Boot: `jbang FILE.java` with Java 17+ and dependency access. Run one Boot app at a time and use the curl examples in the source. These four exercises were not run.
+- MongoDB: `mongosh --file FILE.js` on a local practice server. Each script creates and drops its own temporary collection in studyPractice. Syntax checked only.
+- MySQL 8: `mysql DATABASE < FILE.sql` in a practice database with temporary table privileges. SQLite compatibility checks returned (1,2) and (1,3,65) with adapted DROP syntax. Native MySQL remains untested.
+- Git: `bash FILE.sh`. Both passed in temporary repositories. Use Git 2.28+.
+
+Next: Day 7 — connect service rules to persistence and failure handling.
