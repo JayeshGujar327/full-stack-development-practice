@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson archive</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<main>
+<h1>Lesson archive</h1>
+<p>Change data-state to active and reload to restore the second lesson.</p>
+<ul class="space-y-3 p-4">
+  <li class="border p-2 data-[state=archived]:line-through" data-state="active">Java</li>
+  <li class="border p-2 data-[state=archived]:line-through" data-state="archived">SQL (archived)</li>
+</ul>
+<p>The variant only decorates matching elements. The text keeps the status clear without styling.</p>
+</main>
+</body>
+</html>
