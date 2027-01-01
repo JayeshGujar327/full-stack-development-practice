@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Required fields</title>
+<style>
+label { display:block; margin:1rem; }
+label:has(> input:required)::after { content:" Required"; color:#8b1020; font-weight:bold; }
+</style>
+</head>
+<body>
+<main>
+<h1>Required fields</h1>
+<p>Move required to the second input and refresh. Which label gets a badge?</p>
+<label>Title <input required></label>
+<label>Notes <input></label>
+<p>:has() lets the label respond to its child. The native attribute still enforces the rule.</p>
+</main>
+</body>
+</html>
