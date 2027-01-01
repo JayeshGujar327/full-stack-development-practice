@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topic limits</title>
+
+</head>
+<body>
+<main>
+<h1>Topic limits</h1>
+<p>Pick a topic, then change its data-limit in the markup and reload.</p>
+<button data-limit="3">Java</button>
+<button data-limit="5">SQL</button>
+<output aria-live="polite">Choose a topic</output>
+<p>One handler reads each button’s dataset. Convert the string to a number before adding one.</p>
+<script>
+for (const button of document.querySelectorAll('[data-limit]')) {
+  button.onclick = () => {
+    const limit = Number(button.dataset.limit);
+    document.querySelector('output').textContent =
+      button.textContent + ': attempt ' + (limit + 1) + ' exceeds the limit';
+  };
+}
+</script>
+</main>
+</body>
+</html>
