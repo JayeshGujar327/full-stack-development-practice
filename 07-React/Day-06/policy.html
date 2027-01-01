@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review permissions</title>
+<script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+</head>
+<body>
+<main>
+<h1>Review permissions</h1>
+<p>Switch roles. The button reads the nearest provider, so the toolbar needs no role prop. Recheck access on the server too.</p>
+<div id="root"></div>
+<script>
+const el = React.createElement;
+const Role = React.createContext('reader');
+function Approve() {
+  const role = React.useContext(Role);
+  return el('button', {
+    disabled: role !== 'reviewer',
+    onClick: () => alert('Approved locally')
+  }, 'Approve');
+}
+function Toolbar() {
+  return el('section', null, el(Approve));
+}
+function App() {
+  const [role, setRole] = React.useState('reader');
+  return el(Role.Provider, {value: role},
+    el('label', null, 'Role ', el('select', {
+      value: role, onChange: e => setRole(e.target.value)
+    }, el('option', null, 'reader'), el('option', null, 'reviewer'))),
+    el(Toolbar)
+  );
+}
+ReactDOM.createRoot(document.getElementById('root')).render(el(App));
+</script>
+</main>
+</body>
+</html>
