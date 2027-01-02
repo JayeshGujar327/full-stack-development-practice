@@ -235,4 +235,39 @@ From each Day-06 directory, substitute the linked filename for FILE.
 - MySQL 8: `mysql DATABASE < FILE.sql` in a practice database with temporary table privileges. SQLite compatibility checks returned (1,2) and (1,3,65) with adapted DROP syntax. Native MySQL remains untested.
 - Git: `bash FILE.sh`. Both passed in temporary repositories. Use Git 2.28+.
 
-Next: Day 7 — connect service rules to persistence and failure handling.
+## Day 7 — Persistence and failure handling
+
+32 AI-generated practice exercises across 16 tracks. Learner completion is tracked separately by the learner. Try solving each problem before reading the solution.
+
+| Track | Exercise A | Exercise B |
+| --- | --- | --- |
+| 01-HTML | [Preserve a draft when resetting a form](01-HTML/Day-07/retry.html) | [Distinguish save and submit actions](01-HTML/Day-07/actions.html) |
+| 02-CSS | [Respect reduced motion during sync](02-CSS/Day-07/motion.html) | [Keep a recovery banner visible while scrolling](02-CSS/Day-07/offline.html) |
+| 03-Tailwind-CSS | [Style an in-flight save with aria-busy](03-Tailwind-CSS/Day-07/busy.html) | [Show an empty queue without extra state](03-Tailwind-CSS/Day-07/queue.html) |
+| 04-Bootstrap | [Announce a transient save result](04-Bootstrap/Day-07/toast.html) | [Inspect conflicts in an offcanvas panel](04-Bootstrap/Day-07/drawer.html) |
+| 05-JavaScript | [Recover from corrupt draft storage](05-JavaScript/Day-07/restore.mjs) | [Keep successful writes when a batch partially fails](05-JavaScript/Day-07/parallel.mjs) |
+| 06-TypeScript | [Constrain a generic repository by identifier](06-TypeScript/Day-07/repository.mts) | [Narrow unknown rows before import](06-TypeScript/Day-07/decode.mts) |
+| 07-React | [Restore a browser draft with lazy state](07-React/Day-07/persist.html) | [Undo the latest list deletion](07-React/Day-07/undo.html) |
+| 08-Java | [Round-trip Unicode notes through a temporary file](08-Java/Day-07/Draft.java) | [Report malformed rows without losing valid scores](08-Java/Day-07/ImportScores.java) |
+| 09-Spring | [Handle duplicate keys at the database boundary](09-Spring/Day-07/UniqueTopic.java) | [Roll back a failed pair of inserts](09-Spring/Day-07/Rollback.java) |
+| 10-Spring-Boot | [Prevent duplicate bookmarks atomically](10-Spring-Boot/Day-07/Bookmarks.java) | [Signal temporary unavailability with Retry-After](10-Spring-Boot/Day-07/Outage.java) |
+| 11-MongoDB | [Initialize defaults only on first save](11-MongoDB/Day-07/upsert.js) | [Reject an obsolete document revision](11-MongoDB/Day-07/revision.js) |
+| 12-MySQL | [Recover a batch using a savepoint](12-MySQL/Day-07/checkpoint.sql) | [Locate missing revisions in a change log](12-MySQL/Day-07/gaps.sql) |
+| 13-REST-API | [Distinguish removed records from unknown IDs](13-REST-API/Day-07/gone.mjs) | [Merge partial fields without erasing omitted data](13-REST-API/Day-07/patch.mjs) |
+| 14-Git-GitHub | [Recover a detached commit with a branch](14-Git-GitHub/Day-07/rescue.sh) | [Export tracked content without local edits](14-Git-GitHub/Day-07/export.sh) |
+| 15-Testing | [Bound retries to transient failures](15-Testing/Day-07/retry.test.mjs) | [Test cached reads with an injected clock](15-Testing/Day-07/expiry.test.mjs) |
+| 16-Deployment | [Choose a compatible rollback target](16-Deployment/Day-07/rollout.mjs) | [Drain requests before shutting down](16-Deployment/Day-07/drain.mjs) |
+
+### Running and checking Day 7
+
+Use the linked filename in place of FILE from its Day-07 folder.
+
+- Open HTML files in a browser with CDN access. For React storage, serve the folder on localhost. Inline JavaScript passed syntax checks and both React components rendered on the server. Browser behavior and framework styling still need a visual check.
+- Run JavaScript, TypeScript, REST, testing and deployment with `node FILE` on Node 24. All ten passed locally, including three test cases. TypeScript passed strict checking. REST uses ephemeral loopback ports. Deployment scripts simulate changes without touching a live service.
+- Run Java with `java FILE.java` on Java 21. Both passed.
+- Run Spring and Spring Boot with `jbang FILE.java` on Java 17+ with dependency access. Start one Boot app at a time on port 8080 and use its curl examples. These four programs remain untested.
+- Run MongoDB with `mongosh --file FILE.js` on a local practice server. Each creates and drops a unique collection. Syntax checked only.
+- Run MySQL 8 with `mysql DATABASE < FILE.sql` in a fresh practice session. Adapted SQLite checks retained IDs 1 and 3 and identified missing revisions 2–3 for note 1. Native MySQL execution remains pending.
+- Run Git examples with `bash FILE.sh` using Git 2.28+ and tar. Both passed and print the temporary repository path for inspection.
+
+Next: Day 8 — connect stored records to search and pagination.
