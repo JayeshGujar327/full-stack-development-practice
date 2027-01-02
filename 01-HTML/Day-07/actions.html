@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Distinguish save and submit actions</title>
+<!-- Try both buttons with a blank answer. Only drafts skip validation.
+     Include the submitter so the server can distinguish the actions. -->
+<form>
+  <label>Answer <input name="answer" required></label>
+  <button name="action" value="submit">Submit</button>
+  <button name="action" value="draft" formnovalidate>Save draft</button>
+</form>
+<output></output>
+<script>
+document.querySelector('form').onsubmit = e => {
+  e.preventDefault();
+  const data = new FormData(e.target, e.submitter);
+  document.querySelector('output').value = JSON.stringify(Object.fromEntries(data));
+};
+</script>
+</html>
