@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inspect conflicts in an offcanvas panel</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Open and press Escape. Bootstrap manages focus and the backdrop. -->
+<button class="btn btn-warning" data-bs-toggle="offcanvas" data-bs-target="#review">Review conflict</button>
+<aside class="offcanvas offcanvas-end" id="review" tabindex="-1" aria-labelledby="heading">
+  <div class="offcanvas-header"><h2 id="heading">Compare notes</h2>
+    <button class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+  <p class="offcanvas-body">Local: Trees. Server: Graphs. No edits applied.</p>
+</aside>
+</html>
