@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Respect reduced motion during sync</title>
+<!-- Emulate reduced motion. The text still conveys state without animation. -->
+<style>
+  .sync::before { content: '↻'; display:inline-block; margin-right:.5em }
+  @media (prefers-reduced-motion: no-preference) {
+    .sync::before { animation: spin 1.5s linear infinite }
+  }
+  @keyframes spin { to { transform:rotate(1turn) } }
+</style>
+<p class="sync" role="status">Saving your answer…</p>
+</html>
