@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undo the latest list deletion</title>
+<div id="app"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script>
+const h = React.createElement;
+function App() {
+  // Save the immutable snapshot before removal. Undo restores original ordering.
+  const [topics, setTopics] = React.useState(['Java', 'REST', 'SQL']);
+  const [previous, remember] = React.useState(null);
+  return h('main', null,
+    topics.map(name => h('button', {key:name, onClick:() => {
+      remember(topics);
+      setTopics(topics.filter(item => item !== name));
+    }}, 'Remove ' + name)),
+    h('button', {disabled: !previous, onClick:() => {
+      setTopics(previous);
+      remember(null);
+    }}, 'Undo'));
+}
+ReactDOM.createRoot(document.getElementById('app')).render(h(App));
+</script>
+</html>
