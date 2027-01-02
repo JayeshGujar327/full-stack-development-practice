@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restore a browser draft with lazy state</title>
+<div id="app"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script>
+const h = React.createElement;
+function App() {
+  // Read once on mount. Keep edits usable even when storage is blocked.
+  const [text, edit] = React.useState(() => {
+    try { return localStorage.getItem('day7-note') ?? ''; }
+    catch { return ''; }
+  });
+  const [status, report] = React.useState('');
+  function save() {
+    try { localStorage.setItem('day7-note', text); report('Saved locally'); }
+    catch { report('Could not save. Copy your text before leaving.'); }
+  }
+  return h('main', null,
+    h('textarea', {'aria-label':'Draft', value:text, onChange:e => edit(e.target.value)}),
+    h('button', {onClick:save}, 'Save'),
+    h('output', null, status));
+}
+ReactDOM.createRoot(document.getElementById('app')).render(h(App));
+</script>
+</html>
