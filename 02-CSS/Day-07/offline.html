@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keep a recovery banner visible while scrolling</title>
+<!-- Scroll inside the log. Sticky positioning uses its nearest scroll container. -->
+<style>
+  section { max-height:9rem; overflow:auto; border:1px solid }
+  header { position:sticky; top:0; background:#ffe5b4; color:#321; padding:.6rem }
+  p { padding:1rem }
+</style>
+<section tabindex="0" aria-label="Pending changes">
+  <header>Offline — edits are queued</header>
+  <p>Topic changed</p><p>Notes updated</p><p>Quiz saved</p><p>Review scheduled</p>
+</section>
+</html>
