@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preserve a draft when resetting a form</title>
+<!-- Edit both fields, save a draft, then edit again and reset.
+     Reset uses defaultValue, so advance the baseline only on save. -->
+<form>
+  <label>Topic <input name="topic" value="Queues" required></label>
+  <label>Notes <textarea name="notes">FIFO</textarea></label>
+  <button>Save draft in memory</button>
+  <button type="reset">Restore saved draft</button>
+</form>
+<script>
+document.querySelector('form').onsubmit = event => {
+  event.preventDefault();
+  for (const field of event.target.querySelectorAll('input, textarea'))
+    field.defaultValue = field.value;
+};
+</script>
+</html>
