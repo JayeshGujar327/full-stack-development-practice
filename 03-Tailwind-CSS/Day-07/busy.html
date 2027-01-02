@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Style an in-flight save with aria-busy</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Click Save. The ARIA attribute drives the visual state.
+     Disabled also prevents a second request during the simulated delay. -->
+<button aria-busy="false" class="m-6 rounded bg-blue-800 p-3 text-white aria-busy:opacity-60 disabled:cursor-wait">Save</button>
+<script>
+const button = document.querySelector('button');
+function busy(value) {
+  button.disabled = value;
+  button.setAttribute('aria-busy', String(value));
+  button.textContent = value ? 'Saving…' : 'Save';
+}
+button.onclick = () => { busy(true); setTimeout(() => busy(false), 1500); };
+</script>
+</html>
